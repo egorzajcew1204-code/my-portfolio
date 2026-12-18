@@ -1,17 +1,6 @@
 <!DOCTYPE html>
 <html>
-<head>
-    <title>Phantom_Echo_00</title>
-    <meta charset="utf-8">
-</head>
 <body>
-    <h1>Phantom_Echo_00</h1>
-    <p>Учу Python, OSINT, Linux. Мне 15 лет.</p>
-    <p>Мои проекты:</p>
-    <ul>
-        <li><a href="https://github.com/egorzajcew1204-code">GitHub</a></li>
-    </ul>
-    <p>Сделано с ❤️ на Termux</p>
+<h1>Phantom_Echo_00 — РАБОТАЕТ!</h1>
 </body>
 </html>
-
